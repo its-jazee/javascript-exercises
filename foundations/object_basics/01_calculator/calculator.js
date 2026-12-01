@@ -28,10 +28,6 @@ const power = function(a,b) {
 
 const factorial = function(a) {
   let factorial = 1;
-	// while(a !== 0){
-  //   factorial * a;
-  //   a - 1;
-  // }
   
   for(let i = a; i > 0; i--){
     factorial *= i;
